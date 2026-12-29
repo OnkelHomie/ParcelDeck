@@ -1,15 +1,33 @@
+# ParcelDeck 1.2.2
+
+## Deutsch
+
+Der Update-Manager ist zurück. Er fehlte in 1.2.1.
+
+- Prüfung auf neue Versionen, Download mit SHA-256-Kontrolle und Installation wie in 1.2.0.
+- **Von 1.2.1:** Dieses Update einmal von Hand installieren und danach **Einstellungen und Verwaltung → GitHub-Updates** erneut aktivieren.
+- **Von 1.2.0:** Das Update lässt sich über den Update-Manager installieren.
+
+## English
+
+The update manager is back. It was missing in 1.2.1.
+
+- Update checks, downloads with SHA-256 verification and installation work as in 1.2.0.
+- **From 1.2.1:** Install this update manually once, then enable **Settings and management → GitHub updates** again.
+- **From 1.2.0:** You can install the update using the update manager.
+
 # ParcelDeck 1.2.1
 
 ## Deutsch
 
-- Update-Manager und GitHub-Abfrage entfernt. Updates kommen künftig über die Stores oder als neues Windows-Paket.
+- Update-Manager und GitHub-Abfrage entfernt. In 1.2.2 wieder enthalten.
 - Kurzanleitung mit Link zur Erweiterung in den Tasteneinstellungen von Stream Deck.
 - Warnsymbol auf der Taste, wenn der lokale Port belegt ist.
 - Zugriff der Erweiterung auf den lokalen Port 39741 begrenzt.
 
 ## English
 
-- Removed the update manager and GitHub checks. Updates now come from the stores or as a new Windows package.
+- Removed the update manager and GitHub checks. Restored in 1.2.2.
 - Added quick setup steps and a link to the extension in the Stream Deck key settings.
 - The key shows an alert when the local port is in use.
 - Limited the extension's local access to port 39741.

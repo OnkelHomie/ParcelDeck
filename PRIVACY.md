@@ -20,6 +20,7 @@ The plugin keeps this data in `%LOCALAPPDATA%\ParcelDeck`. The extension uses th
 
 - **Carriers:** To check a shipment, ParcelDeck opens the tracking page of DHL, GLS, Hermes, DPD or UPS. The carrier receives the tracking number, the postcode if needed, and your IP address as with any visit to its website.
 - **Amazon.de:** With your permission, the extension or plugin opens your tracking pages using your own session. If you enable automatic discovery, the extension also reads the first page of your orders about every 30 minutes and Amazon tracking pages you open, to find shipments.
+- **GitHub (Windows package only, optional):** If you enable update checks, the extension asks `api.github.com` for the latest version every 12 hours. The plugin downloads an update from GitHub only when you start it. GitHub receives your IP address and the repository name, but no shipment data. Store versions do not contain this function.
 - **Between extension and plugin:** Data is exchanged only on your computer through `127.0.0.1:39741`.
 
 The websites of these companies are subject to their own privacy policies.
@@ -32,6 +33,7 @@ The websites of these companies are subject to their own privacy policies.
 | Storage, alarms | Remember shipments and refresh them |
 | `127.0.0.1:39741` | Talk to the Stream Deck plugin on your computer |
 | `www.amazon.de` (optional) | Refresh Amazon shipments. You are asked first |
+| `api.github.com` (optional, Windows package only) | Check for updates. You are asked first |
 | Background (optional) | Keep the browser running for tracking. You are asked first |
 
 ## Delete your data
@@ -64,6 +66,7 @@ Das Plugin speichert unter `%LOCALAPPDATA%\ParcelDeck`, die Erweiterung im lokal
 
 - **Paketdienste:** Zum Abruf öffnet ParcelDeck die Trackingseite von DHL, GLS, Hermes, DPD oder UPS. Der Dienst erhält die Sendungsnummer, bei Bedarf die Postleitzahl und wie bei jedem Besuch deine IP-Adresse.
 - **Amazon.de:** Mit deiner Freigabe öffnen Erweiterung oder Plugin deine Trackingseiten in deiner eigenen Sitzung. Bei aktivierter automatischer Erkennung liest die Erweiterung zusätzlich etwa alle 30 Minuten die erste Seite deiner Bestellungen sowie Amazon-Trackingseiten, die du öffnest.
+- **GitHub (nur Windows-Paket, optional):** Bei aktivierter Update-Prüfung fragt die Erweiterung alle 12 Stunden bei `api.github.com` nach der neuesten Version. Das Plugin lädt ein Update nur herunter, wenn du es startest. GitHub erhält deine IP-Adresse und den Projektnamen, aber keine Sendungsdaten. Store-Versionen enthalten diese Funktion nicht.
 - **Zwischen Erweiterung und Plugin:** Der Austausch läuft nur auf deinem Computer über `127.0.0.1:39741`.
 
 Für die Websites dieser Unternehmen gelten deren Datenschutzerklärungen.

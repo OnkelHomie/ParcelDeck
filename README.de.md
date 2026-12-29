@@ -10,13 +10,13 @@ Amazon.de, DHL, GLS, Hermes, DPD und UPS direkt auf dem Elgato Stream Deck. Das 
 
 ![Beispiel für Zustellstopps](preview.png)
 
-## Installation · Version 1.2.1
+## Installation · Version 1.2.2
 
-Wähle unter [Downloads](https://github.com/OnkelHomie/ParcelDeck/releases/latest) die Datei **ParcelDeck-1.2.1.zip**. Die automatisch erzeugten GitHub-Quellarchive enthalten keinen Installer.
+Wähle unter [Downloads](https://github.com/OnkelHomie/ParcelDeck/releases/latest) die Datei **ParcelDeck-1.2.2.zip**. Die automatisch erzeugten GitHub-Quellarchive enthalten keinen Installer.
 
 Windows 10 oder 11, Stream Deck ab 7.1 und ein Chromium-Browser ab 120. Für den Plugin-Modus wird Microsoft Edge oder Google Chrome benötigt.
 
-1. Das Windows-Paket **ParcelDeck-1.2.1.zip** vollständig in einen festen Ordner entpacken. Die Datei mit der Endung **.streamDeckPlugin** doppelt anklicken und die Installation bestätigen.
+1. Das Windows-Paket **ParcelDeck-1.2.2.zip** vollständig in einen festen Ordner entpacken. Die Datei mit der Endung **.streamDeckPlugin** doppelt anklicken und die Installation bestätigen.
 2. In Stream Deck **Alle Sendungen** oder je eine Taste pro Paketdienst hinzufügen.
 3. In Opera GX, Chrome, Edge oder Brave die Erweiterungsverwaltung öffnen. Den Entwicklermodus des Browsers einschalten und über **Entpackte Erweiterung laden** den Unterordner **extension** auswählen.
 4. Eine ParcelDeck-Taste 1,5 Sekunden gedrückt halten, loslassen und die sechsstellige PIN in der Erweiterung eingeben. Die PIN gilt zwei Minuten. Bei **Stream Deck verbunden** entfällt dieser Schritt.
@@ -24,11 +24,27 @@ Windows 10 oder 11, Stream Deck ab 7.1 und ein Chromium-Browser ab 120. Für den
 
 ## Aktualisieren
 
-Öffne die neue Datei mit der Endung **.streamDeckPlugin** und bestätige in Stream Deck. Bei einer entpackten Erweiterung ersetzt du den Inhalt des bisherigen Ordners **extension**, behältst den Pfad bei und klickst in der Erweiterungsverwaltung auf **Neu laden**. Kopplung und Sendungen bleiben erhalten. Entferne die Erweiterung nicht.
+Version 1.2.1 erschien ohne Update-Manager. Wer sie nutzt, installiert 1.2.2 einmal von Hand und aktiviert die GitHub-Prüfung erneut.
 
-Versionen aus einem Erweiterungs-Store oder dem Elgato Marketplace werden dort aktualisiert. Nach dem Wechsel von der entpackten Erweiterung zur Store-Version einmal mit neuer PIN koppeln und Amazon-Sendungen im Browser-Modus erneut übernehmen.
+Öffne die neue Datei mit der Endung **.streamDeckPlugin** und bestätige in Stream Deck. Ersetze den Inhalt des bisherigen Ordners **extension**, behalte Pfad und Browserprofil bei und klicke in der Erweiterungsverwaltung auf **Neu laden**. Kopplung und Sendungen bleiben erhalten. Entferne die Erweiterung nicht.
 
-Der Update-Manager aus 1.2.0 entfällt ab 1.2.1. ParcelDeck kontaktiert GitHub nicht mehr.
+## GitHub-Updates
+
+Das Windows-Paket von GitHub enthält einen Update-Manager. Versionen aus einem Store enthalten ihn nicht, weil der Store die Updates liefert.
+
+Öffne **Einstellungen und Verwaltung → GitHub-Updates**. Prüfe die vorgeschlagene Projektadresse `OnkelHomie/ParcelDeck` und klicke auf **Aktivieren und prüfen**. Erlaube den Zugriff auf `api.github.com`. Bei einem anderen Veröffentlichungsort kannst du eine GitHub-Projektadresse oder `Besitzer/Projekt` eintragen. Verwende nur ein vertrauenswürdiges öffentliches Repository.
+
+ParcelDeck prüft beim Aktivieren und danach alle zwölf Stunden im laufenden Browserprofil. Nach einer längeren Pause wird die Prüfung beim Start nachgeholt. **Jetzt prüfen** verwendet für 30 Sekunden das letzte Ergebnis. Ein Pfeil am Erweiterungssymbol und auf der Stream-Deck-Taste weist auf ein Update hin.
+
+### Update installieren
+
+Öffne den **Update-Manager**. Die beiden Zeilen zeigen die installierten Versionen und das jeweilige Update. Starte Stream Deck und prüfe die Kopplung, falls die Plugin-Version fehlt.
+
+1. Wähle **Herunterladen und prüfen**. ParcelDeck vergleicht die SHA-256-Prüfsumme mit GitHub und der Prüfsummendatei und kontrolliert beide Paketversionen. Bei Abweichungen stoppt die Installation. Andere Projektadressen erlauben nur manuelle Downloads.
+2. Wähle bei Bedarf **Erweiterung aktualisieren** und im Windows-Dialog die Datei **manifest.json** im bisher geladenen Erweiterungsordner. Die Sicherung liegt unter `%LOCALAPPDATA%\ParcelDeck\Updates` im Ordner **backup-…**. Öffne das Popup erneut und wähle **Erweiterung neu laden**. Alternativ nutze die Erweiterungsverwaltung.
+3. Wähle **Plugin-Installation starten** und bestätige in Stream Deck. Prüfe danach beide Versionen. Bei einem Abbruch kannst du das Windows-Paket wie oben beschrieben manuell installieren.
+
+Die Prüfung nutzt GitHubs öffentliches Release-API. GitHub erhält die Projektadresse und übliche Verbindungsdaten wie die IP-Adresse. ParcelDeck überträgt keine Sendungsdaten, PINs oder Anmeldedaten. Projektadresse, Prüfzeitpunkt und Ergebnis bleiben lokal gespeichert. **Update-Prüfung ausschalten** entfernt diese Daten, den Prüfauftrag und die optionale GitHub-Freigabe. Ein fehlendes öffentliches Release beeinträchtigt die Sendungsverfolgung nicht.
 
 ## Pakete und Namen
 
