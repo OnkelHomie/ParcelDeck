@@ -1,6 +1,6 @@
 # ParcelDeck
 
-[Deutsch](README.de.md) · [Download for Windows](https://github.com/OnkelHomie/ParcelDeck/releases/latest) · [Release history](https://github.com/OnkelHomie/ParcelDeck/releases)
+[Deutsch](README.de.md) · [Download for Windows](https://github.com/OnkelHomie/ParcelDeck/releases/latest) · [Release history](https://github.com/OnkelHomie/ParcelDeck/releases) · [Privacy](PRIVACY.md)
 
 Track your deliveries on an Elgato Stream Deck. ParcelDeck shows the latest status, delivery window and remaining stops when the carrier provides them. It runs locally on Windows without Home Assistant or a ParcelDeck account.
 
@@ -8,7 +8,7 @@ Track your deliveries on an Elgato Stream Deck. ParcelDeck shows the latest stat
 
 Choose **EN** or **DE** in the extension header. Stream Deck keys and Windows notifications follow the Stream Deck app language.
 
-For installation, use **ParcelDeck-1.2.0.zip** under [Release assets](https://github.com/OnkelHomie/ParcelDeck/releases/latest). GitHub’s automatic source archives do not include the installer.
+For installation, use **ParcelDeck-1.2.1.zip** under [Release assets](https://github.com/OnkelHomie/ParcelDeck/releases/latest). GitHub’s automatic source archives do not include the installer.
 
 ## Supported services
 
@@ -31,27 +31,13 @@ You need Windows 10 or 11, Stream Deck software 7.1 or later and a Chromium brow
 4. Hold a ParcelDeck key for 1.5 seconds and release it. Enter the six-digit PIN in the extension within two minutes. Skip this step if the extension is already connected.
 5. Enable Stream Deck under **Settings → Apps → Startup** in Windows to resume tracking after sign-in.
 
-## Update the Stream Deck plugin and browser extension
+## Update
 
-When upgrading from an earlier version to 1.2.0, install both components manually once. Download [the latest Windows ZIP](https://github.com/OnkelHomie/ParcelDeck/releases/latest), extract it and double-click the **.streamDeckPlugin** file. Confirm the update in Stream Deck. Check the installed plugin version under **Preferences → Plugins → ParcelDeck**.
+Install the new **.streamDeckPlugin** file and confirm in Stream Deck. For an unpacked extension, replace the contents of the existing **extension** folder, keep the same path and click **Reload** in the extensions manager. Your pairing and shipments stay in place. Uninstalling the extension can remove local settings.
 
-### Keep your browser pairing
+Copies from an extension store or Elgato Marketplace are updated there. After switching from the unpacked extension to a store copy, pair once with a new PIN and import Amazon shipments tracked in browser mode again.
 
-Back up the existing extension folder and extract the new ZIP separately. Replace the contents of the old extension folder with everything inside the new **extension** folder, including **icons** and **_locales**. Keep the same path and browser profile. Click **Reload** in the extensions manager. Verify the version, connection and shipment list. Uninstalling the extension can remove local settings.
-
-## Check for updates
-
-In the extension settings, find **GitHub updates**, confirm `OnkelHomie/ParcelDeck` and enable the check. Grant access to `api.github.com` when prompted. An arrow on the extension icon and Stream Deck key indicates an available update.
-
-### Future updates from 1.2.0 onwards
-
-Open the **Update manager** to see installed and available versions for each component. If the plugin version is missing, start Stream Deck and check pairing.
-
-1. Choose **Download and verify**. ParcelDeck checks the SHA-256 hash against GitHub and the checksum file and verifies both package versions. A mismatch blocks installation. Custom repositories support manual downloads only.
-2. If needed, choose **Update extension** and select **manifest.json** in the currently loaded extension folder. Backups are saved in a **backup-…** folder under `%LOCALAPPDATA%\ParcelDeck\Updates`. Reopen the popup and click **Reload extension** or reload it in the browser’s extensions manager.
-3. Choose **Start plugin installation** and confirm in Stream Deck. Check both versions again. If interrupted, you can still install manually using the Windows ZIP.
-
-Checks run when enabled and every 12 hours while the browser profile is running. An overdue check runs at startup. Manual checks reuse results for 30 seconds. GitHub receives the repository name and standard connection information such as your IP address. The request excludes shipment details, PINs and credentials. Disabling checks removes the local result, schedule and optional permission.
+The update manager from 1.2.0 was removed in 1.2.1. ParcelDeck no longer contacts GitHub.
 
 ## Track a delivery
 

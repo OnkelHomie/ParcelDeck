@@ -1,3 +1,19 @@
+# ParcelDeck 1.2.1
+
+## Deutsch
+
+- Update-Manager und GitHub-Abfrage entfernt. Updates kommen künftig über die Stores oder als neues Windows-Paket.
+- Kurzanleitung mit Link zur Erweiterung in den Tasteneinstellungen von Stream Deck.
+- Warnsymbol auf der Taste, wenn der lokale Port belegt ist.
+- Zugriff der Erweiterung auf den lokalen Port 39741 begrenzt.
+
+## English
+
+- Removed the update manager and GitHub checks. Updates now come from the stores or as a new Windows package.
+- Added quick setup steps and a link to the extension in the Stream Deck key settings.
+- The key shows an alert when the local port is in use.
+- Limited the extension's local access to port 39741.
+
 # ParcelDeck 1.2.0
 
 ## Deutsch
