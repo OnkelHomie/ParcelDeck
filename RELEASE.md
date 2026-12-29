@@ -1,3 +1,17 @@
+# ParcelDeck 1.2.0
+
+## Deutsch
+
+Der Update-Manager zeigt die installierten Versionen des Stream-Deck-Plugins und der Browser-Erweiterung getrennt an. Die optionale GitHub-Prüfung läuft alle zwölf Stunden. Ein Pfeil weist auf Updates hin. Downloads und Installation startest du selbst.
+
+**Umstieg auf 1.2.0** · Lade **ParcelDeck-1.2.0.zip** herunter und entpacke es separat. Öffne die **.streamDeckPlugin**-Datei und bestätige in Stream Deck. Sichere deinen bisherigen Erweiterungsordner und kopiere den gesamten Inhalt von **extension** dort hinein. Behalte Pfad und Browserprofil bei. Lade die Erweiterung neu und prüfe beide Versionen. Die nächsten Updates kannst du im Manager prüfen und installieren.
+
+## English
+
+The update manager displays separate versions for the Stream Deck plugin and browser extension. Optional GitHub checks run every 12 hours. An arrow indicates available updates. You control downloads and installation.
+
+**Upgrading to 1.2.0** · Download **ParcelDeck-1.2.0.zip** and extract it separately. Open the **.streamDeckPlugin** file and confirm in Stream Deck. Back up your existing extension folder and copy the entire contents of **extension** into it. Keep the same path and browser profile. Reload the extension and check both versions. Use the manager to verify and install future updates.
+
 # ParcelDeck 1.1.0
 
 **English** · Select English or German in the browser extension. Stream Deck actions, key labels and Windows notifications follow the Stream Deck language. Existing shipment names and pairing stay in place. Tracking still focuses on Germany. Update both the plugin and the extension.

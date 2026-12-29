@@ -10,13 +10,13 @@ Amazon.de, DHL, GLS, Hermes, DPD und UPS direkt auf dem Elgato Stream Deck. Das 
 
 ![Beispiel für Zustellstopps](preview.png)
 
-## Installation · Version 1.1.0
+## Installation · Version 1.2.0
 
-Wähle unter [Downloads](https://github.com/OnkelHomie/ParcelDeck/releases/latest) die Datei **ParcelDeck-1.1.0.zip**. Die automatisch erzeugten GitHub-Quellarchive enthalten keinen Installer.
+Wähle unter [Downloads](https://github.com/OnkelHomie/ParcelDeck/releases/latest) die Datei **ParcelDeck-1.2.0.zip**. Die automatisch erzeugten GitHub-Quellarchive enthalten keinen Installer.
 
 Windows 10 oder 11, Stream Deck ab 7.1 und ein Chromium-Browser ab 120. Für den Plugin-Modus wird Microsoft Edge oder Google Chrome benötigt.
 
-1. Das Windows-Paket **ParcelDeck-1.1.0.zip** vollständig in einen festen Ordner entpacken. Die Datei mit der Endung **.streamDeckPlugin** doppelt anklicken und die Installation bestätigen.
+1. Das Windows-Paket **ParcelDeck-1.2.0.zip** vollständig in einen festen Ordner entpacken. Die Datei mit der Endung **.streamDeckPlugin** doppelt anklicken und die Installation bestätigen.
 2. In Stream Deck **Alle Sendungen** oder je eine Taste pro Paketdienst hinzufügen.
 3. In Opera GX, Chrome, Edge oder Brave die Erweiterungsverwaltung öffnen. Den Entwicklermodus des Browsers einschalten und über **Entpackte Erweiterung laden** den Unterordner **extension** auswählen.
 4. Eine ParcelDeck-Taste 1,5 Sekunden gedrückt halten, loslassen und die sechsstellige PIN in der Erweiterung eingeben. Die PIN gilt zwei Minuten. Bei **Stream Deck verbunden** entfällt dieser Schritt.
@@ -24,12 +24,12 @@ Windows 10 oder 11, Stream Deck ab 7.1 und ein Chromium-Browser ab 120. Für den
 
 ## Stream-Deck-Plugin und Erweiterung aktualisieren
 
-Der GitHub-Hinweis prüft nur die Version der Browser-Erweiterung. Auch wenn sie aktuell ist, kann auf dem Stream Deck noch eine ältere Plugin-Version installiert sein. Lade die [aktuelle Windows-ZIP](https://github.com/OnkelHomie/ParcelDeck/releases/latest) herunter.
+Für den Wechsel von einer älteren Version auf 1.2.0 installierst du beide Komponenten einmal von Hand. Lade das [Windows-Paket](https://github.com/OnkelHomie/ParcelDeck/releases/latest) herunter.
 
 1. Sichere den bisherigen Erweiterungsordner. Entpacke die neue ZIP-Datei separat.
 2. Doppelklicke auf die Datei mit der Endung **.streamDeckPlugin**. Bestätige das Update in Stream Deck und prüfe die Version unter **Einstellungen → Plugins → ParcelDeck**.
-3. Ersetze den Inhalt des bisherigen Erweiterungsordners durch den Inhalt von **extension**, einschließlich **icons**. Behalte den Pfad und das Browserprofil bei. Entferne die Erweiterung nicht.
-4. Klicke in der Erweiterungsverwaltung auf **Neu laden**. Prüfe im Popup die Version **v1.1.0**, die Meldung **Stream Deck verbunden** und deine Sendungen.
+3. Ersetze den Inhalt des bisherigen Erweiterungsordners durch den Inhalt von **extension**, einschließlich **icons** und **_locales**. Behalte den Pfad und das Browserprofil bei. Entferne die Erweiterung nicht.
+4. Klicke in der Erweiterungsverwaltung auf **Neu laden**. Prüfe im Popup die Version **v1.2.0**, die Meldung **Stream Deck verbunden** und deine Sendungen.
 
 Die Kennung des Plugins und das Datenformat von 0.4.1 bleiben gleich. Eine neue PIN ist nur bei fehlender oder ungültiger Kopplung nötig. Bei einem Wechsel auf eine ältere Version können zusätzliche Pakete verloren gehen. Beim Umstieg von 0.1.0 bitte Sendungen erneut übernehmen.
 
@@ -37,7 +37,15 @@ Die Kennung des Plugins und das Datenformat von 0.4.1 bleiben gleich. Eine neue 
 
 Öffne **Einstellungen und Verwaltung → GitHub-Updates**. Prüfe die vorgeschlagene Projektadresse `OnkelHomie/ParcelDeck` und klicke auf **Aktivieren und prüfen**. Erlaube den Zugriff auf `api.github.com`. Bei einem anderen Veröffentlichungsort kannst du eine GitHub-Projektadresse oder `Besitzer/Projekt` eintragen. Verwende nur ein vertrauenswürdiges öffentliches Repository.
 
-ParcelDeck prüft beim Aktivieren und danach alle zwölf Stunden im laufenden Browserprofil. Nach einer längeren Pause wird die Prüfung beim Start nachgeholt. **Jetzt prüfen** verwendet für 30 Sekunden das letzte Ergebnis. Ein Pfeil am Erweiterungssymbol und ein Hinweis im Popup führen zum neueren GitHub-Release. Lade dort das Windows-Paket herunter und aktualisiere wie oben beschrieben. Die Installation bleibt manuell.
+ParcelDeck prüft beim Aktivieren und danach alle zwölf Stunden im laufenden Browserprofil. Nach einer längeren Pause wird die Prüfung beim Start nachgeholt. **Jetzt prüfen** verwendet für 30 Sekunden das letzte Ergebnis. Ein Pfeil am Erweiterungssymbol und auf der Stream-Deck-Taste weist auf ein Update hin.
+
+### Künftige Updates ab 1.2.0
+
+Öffne den **Update-Manager**. Die beiden Zeilen zeigen die installierten Versionen und das jeweilige Update. Starte Stream Deck und prüfe die Kopplung, falls die Plugin-Version fehlt.
+
+1. Wähle **Herunterladen und prüfen**. ParcelDeck vergleicht die SHA-256-Prüfsumme mit GitHub und der Prüfsummendatei und kontrolliert beide Paketversionen. Bei Abweichungen stoppt die Installation. Andere Projektadressen erlauben nur manuelle Downloads.
+2. Wähle bei Bedarf **Erweiterung aktualisieren** und im Windows-Dialog die Datei **manifest.json** im bisher geladenen Erweiterungsordner. Die Sicherung liegt unter `%LOCALAPPDATA%\ParcelDeck\Updates` im Ordner **backup-…**. Öffne das Popup erneut und wähle **Erweiterung neu laden**. Alternativ nutze die Erweiterungsverwaltung.
+3. Wähle **Plugin-Installation starten** und bestätige in Stream Deck. Prüfe danach beide Versionen. Bei einem Abbruch kannst du das Windows-Paket wie oben beschrieben manuell installieren.
 
 Die Prüfung nutzt GitHubs öffentliches Release-API. GitHub erhält die Projektadresse und übliche Verbindungsdaten wie die IP-Adresse. ParcelDeck überträgt keine Sendungsdaten, PINs oder Anmeldedaten. Projektadresse, Prüfzeitpunkt und Ergebnis bleiben lokal gespeichert. **Update-Prüfung ausschalten** entfernt diese Daten, den Prüfauftrag und die optionale GitHub-Freigabe. Ein fehlendes öffentliches Release beeinträchtigt die Sendungsverfolgung nicht.
 
